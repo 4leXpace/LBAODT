@@ -13,8 +13,8 @@
     "gray-matter": "^4.0.3",
     "@vercel/analytics": "^1.5.0",
     "@vercel/speed-insights": "^1.2.0",
-    "jsondiffpatch": "^0.6.0",
-    "react-diff-viewer-continued": "^3.2.6"
+    "jsondiffpatch": "^0.7.3",
+    "react-diff-viewer-continued": "^4.0.5"
   },
   "devDependencies": {
     "typescript": "^5.8.3",
