@@ -60,7 +60,9 @@ export default function JsonComparatorPage() {
         />
       </div>
 
-      <button onClick={compare}>Comparer</button>
+<button className="btn-primary" onClick={compare}>
+  Comparer
+</button>
 
       {error && (
         <div style={{ color: '#dc2626', marginTop: '1rem' }}>
